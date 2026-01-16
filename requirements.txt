@@ -1,0 +1,6 @@
+Django
+cloudinary
+python-dotenv
+psycopg2-binary
+openpyxl
+xlsxwriter
